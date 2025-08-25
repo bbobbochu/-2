@@ -3,7 +3,7 @@ import schedule
 import time
 
 # 1. 디스코드 웹후크 URL
-WEBHOOK_URL = "https://discord.com/api/webhooks/1409449659377651775/vtQoRgseDj2uu_EcD7mbkC2kLY5_8L-rsiI93xl7T2GCSlkQrEF_6OuhqetGEhDlsGof"
+WEBHOOK_URL = "https://discord.com/api/webhooks/1409472513720713287/wTf5LRwV3gMaSX3YYc1KMdfoktfWT-aMSYE8mvDID83FIxn1SfBh8lsop7bWoGrkHnV-"
 
 # 2. 알람 메시지 보내는 함수
 def send_alarm(message):
@@ -39,3 +39,4 @@ print("귀여운 알람 봇 시작! 🐰")
 while True:
     schedule.run_pending()
     time.sleep(30)
+
